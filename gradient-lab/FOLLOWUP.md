@@ -1,0 +1,8 @@
+# Diagnostic extension
+
+The main results were summarized and their checksums recorded before this extension or the held-out run. H2 failed after final rounding in all four shallow cells, although the blue/white ordering had survived the floating reduction. These follow-ups were specified after seeing the main results and before generating the held-out fields.
+
+1. Compare the same 32 cycles/image band with the narrower 16 cycles/image band at 256 × 256. The latter corresponds to 1/16 cycle/output pixel. Report both to expose dependence on the chosen error scale.
+2. On all shallow primary frames and the separate curved fields, independently vary the final quantization only. The initial condition is white, blue or deferred (no quantization before the box mean). Cross with nearest half up, nearest ties to even, a new coordinate hash and a different blue mask. Final thresholds are matched across initial conditions. Fresh blue uses mask (seed+1) modulo 4. The white key is scrambled again with a distinct salt. Report error against the same high-precision reference mean. The fresh masks are deterministic interventions and supply no extra image samples.
+3. Include the total pixel MSE and signed bias cost of reducing broad error. Compare the repeated half-up branch to the original output and independently regenerate the inputs and spectra. Do not imply that a post hoc intervention has been shown preferable by observers.
+4. Keep all primary results, including the failed prediction. Evaluate the unchanged protocol and the diagnostics on the held-out data only after freezing this file and the follow-up source.

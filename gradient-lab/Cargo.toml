@@ -1,0 +1,12 @@
+[package]
+name = "gradient-lab"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+
+[workspace]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

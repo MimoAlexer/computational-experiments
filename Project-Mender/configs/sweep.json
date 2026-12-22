@@ -1,0 +1,131 @@
+{
+  "seed": 300001,
+  "pairs": 2048,
+  "base": {
+    "n": 64,
+    "horizon": 54,
+    "budget": 128,
+    "neighbours": 4,
+    "lag": 0,
+    "length": 0.46,
+    "halfwidth": 0.028,
+    "radius": 0.095,
+    "band": 0.5,
+    "bias": 0.75,
+    "shift": 0,
+    "switch_after": 0
+  },
+  "cases": {
+    "bias_000": {
+      "bias": 0
+    },
+    "bias_005": {
+      "bias": 0.05
+    },
+    "bias_010": {
+      "bias": 0.1
+    },
+    "bias_015": {
+      "bias": 0.15
+    },
+    "bias_020": {
+      "bias": 0.2
+    },
+    "bias_025": {
+      "bias": 0.25
+    },
+    "bias_030": {
+      "bias": 0.3
+    },
+    "bias_035": {
+      "bias": 0.35
+    },
+    "bias_040": {
+      "bias": 0.4
+    },
+    "bias_045": {
+      "bias": 0.45
+    },
+    "bias_050": {
+      "bias": 0.5
+    },
+    "bias_055": {
+      "bias": 0.55
+    },
+    "bias_060": {
+      "bias": 0.6
+    },
+    "bias_065": {
+      "bias": 0.65
+    },
+    "bias_070": {
+      "bias": 0.7
+    },
+    "bias_075": {
+      "bias": 0.75
+    },
+    "bias_080": {
+      "bias": 0.8
+    },
+    "bias_085": {
+      "bias": 0.85
+    },
+    "bias_090": {
+      "bias": 0.9
+    },
+    "bias_095": {
+      "bias": 0.95
+    },
+    "bias_100": {
+      "bias": 1
+    },
+    "offset_00625": {
+      "shift": 0.0625
+    },
+    "offset_01250": {
+      "shift": 0.125
+    },
+    "offset_01875": {
+      "shift": 0.1875
+    },
+    "offset_02500": {
+      "shift": 0.25
+    },
+    "offset_03125": {
+      "shift": 0.3125
+    },
+    "offset_03750": {
+      "shift": 0.375
+    },
+    "offset_04375": {
+      "shift": 0.4375
+    },
+    "offset_05000": {
+      "shift": 0.5
+    },
+    "offset_05625": {
+      "shift": 0.5625
+    },
+    "offset_06250": {
+      "shift": 0.625
+    },
+    "offset_06875": {
+      "shift": 0.6875
+    },
+    "offset_07500": {
+      "shift": 0.75
+    },
+    "offset_08125": {
+      "shift": 0.8125
+    },
+    "offset_08750": {
+      "shift": 0.875
+    },
+    "offset_09375": {
+      "shift": 0.9375
+    },
+    "offset_10000": {
+      "shift": 1
+    }
+  }
+}

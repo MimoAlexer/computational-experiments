@@ -1,0 +1,27 @@
+{
+  "seed": 1001,
+  "pairs": 96,
+  "base": {
+    "n": 64,
+    "horizon": 54,
+    "budget": 128,
+    "neighbours": 4,
+    "lag": 0,
+    "length": 0.46,
+    "halfwidth": 0.028,
+    "radius": 0.095,
+    "band": 0.5,
+    "bias": 0.75,
+    "shift": 0,
+    "switch_after": 0
+  },
+  "cases": {
+    "edge": {},
+    "uniform": {
+      "bias": 0
+    },
+    "opposite": {
+      "shift": 1
+    }
+  }
+}

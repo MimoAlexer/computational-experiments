@@ -1,0 +1,192 @@
+{
+  "seed": 200001,
+  "pairs": 1024,
+  "base": {
+    "n": 64,
+    "horizon": 54,
+    "budget": 128,
+    "neighbours": 4,
+    "lag": 0,
+    "length": 0.46,
+    "halfwidth": 0.028,
+    "radius": 0.095,
+    "band": 0.5,
+    "bias": 0.75,
+    "shift": 0,
+    "switch_after": 0
+  },
+  "cases": {
+    "reference_edge": {},
+    "reference_uniform": {
+      "bias": 0
+    },
+    "reference_opposite": {
+      "shift": 1
+    },
+    "coarse_edge": {
+      "n": 32
+    },
+    "coarse_uniform": {
+      "n": 32,
+      "bias": 0
+    },
+    "coarse_opposite": {
+      "n": 32,
+      "shift": 1
+    },
+    "fine_edge": {
+      "n": 96
+    },
+    "fine_uniform": {
+      "n": 96,
+      "bias": 0
+    },
+    "fine_opposite": {
+      "n": 96,
+      "shift": 1
+    },
+    "double_edge": {
+      "n": 128
+    },
+    "double_uniform": {
+      "n": 128,
+      "bias": 0
+    },
+    "double_opposite": {
+      "n": 128,
+      "shift": 1
+    },
+    "diagonal_edge": {
+      "neighbours": 8
+    },
+    "diagonal_uniform": {
+      "neighbours": 8,
+      "bias": 0
+    },
+    "diagonal_opposite": {
+      "neighbours": 8,
+      "shift": 1
+    },
+    "delayed_edge": {
+      "lag": 1
+    },
+    "delayed_uniform": {
+      "lag": 1,
+      "bias": 0
+    },
+    "delayed_opposite": {
+      "lag": 1,
+      "shift": 1
+    },
+    "lowstock_edge": {
+      "budget": 64
+    },
+    "lowstock_uniform": {
+      "budget": 64,
+      "bias": 0
+    },
+    "lowstock_opposite": {
+      "budget": 64,
+      "shift": 1
+    },
+    "highstock_edge": {
+      "budget": 256
+    },
+    "highstock_uniform": {
+      "budget": 256,
+      "bias": 0
+    },
+    "highstock_opposite": {
+      "budget": 256,
+      "shift": 1
+    },
+    "smallpatch_edge": {
+      "radius": 0.06
+    },
+    "smallpatch_uniform": {
+      "radius": 0.06,
+      "bias": 0
+    },
+    "smallpatch_opposite": {
+      "radius": 0.06,
+      "shift": 1
+    },
+    "bigpatch_edge": {
+      "radius": 0.13
+    },
+    "bigpatch_uniform": {
+      "radius": 0.13,
+      "bias": 0
+    },
+    "bigpatch_opposite": {
+      "radius": 0.13,
+      "shift": 1
+    },
+    "narrow_edge": {
+      "halfwidth": 0.02
+    },
+    "narrow_uniform": {
+      "halfwidth": 0.02,
+      "bias": 0
+    },
+    "narrow_opposite": {
+      "halfwidth": 0.02,
+      "shift": 1
+    },
+    "wide_edge": {
+      "halfwidth": 0.04
+    },
+    "wide_uniform": {
+      "halfwidth": 0.04,
+      "bias": 0
+    },
+    "wide_opposite": {
+      "halfwidth": 0.04,
+      "shift": 1
+    },
+    "short_edge": {
+      "length": 0.32
+    },
+    "short_uniform": {
+      "length": 0.32,
+      "bias": 0
+    },
+    "short_opposite": {
+      "length": 0.32,
+      "shift": 1
+    },
+    "long_edge": {
+      "length": 0.6
+    },
+    "long_uniform": {
+      "length": 0.6,
+      "bias": 0
+    },
+    "long_opposite": {
+      "length": 0.6,
+      "shift": 1
+    },
+    "tight_edge": {
+      "band": 0.25
+    },
+    "tight_uniform": {
+      "band": 0.25,
+      "bias": 0
+    },
+    "tight_opposite": {
+      "band": 0.25,
+      "shift": 1
+    },
+    "broad_edge": {
+      "band": 0.75
+    },
+    "broad_uniform": {
+      "band": 0.75,
+      "bias": 0
+    },
+    "broad_opposite": {
+      "band": 0.75,
+      "shift": 1
+    }
+  }
+}

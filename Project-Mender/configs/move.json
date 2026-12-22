@@ -1,0 +1,93 @@
+{
+  "seed": 400001,
+  "pairs": 2048,
+  "base": {
+    "n": 64,
+    "horizon": 54,
+    "budget": 128,
+    "neighbours": 4,
+    "lag": 0,
+    "length": 0.46,
+    "halfwidth": 0.028,
+    "radius": 0.095,
+    "band": 0.5,
+    "bias": 0.75,
+    "shift": 0,
+    "switch_after": 0
+  },
+  "cases": {
+    "move_00": {
+      "shift": 1,
+      "switch_after": 0
+    },
+    "move_06": {
+      "shift": 1,
+      "switch_after": 6
+    },
+    "move_12": {
+      "shift": 1,
+      "switch_after": 12
+    },
+    "move_18": {
+      "shift": 1,
+      "switch_after": 18
+    },
+    "move_21": {
+      "shift": 1,
+      "switch_after": 21
+    },
+    "move_24": {
+      "shift": 1,
+      "switch_after": 24
+    },
+    "move_25": {
+      "shift": 1,
+      "switch_after": 25
+    },
+    "move_26": {
+      "shift": 1,
+      "switch_after": 26
+    },
+    "move_27": {
+      "shift": 1,
+      "switch_after": 27
+    },
+    "move_28": {
+      "shift": 1,
+      "switch_after": 28
+    },
+    "move_29": {
+      "shift": 1,
+      "switch_after": 29
+    },
+    "move_30": {
+      "shift": 1,
+      "switch_after": 30
+    },
+    "move_33": {
+      "shift": 1,
+      "switch_after": 33
+    },
+    "move_36": {
+      "shift": 1,
+      "switch_after": 36
+    },
+    "move_39": {
+      "shift": 1,
+      "switch_after": 39
+    },
+    "move_42": {
+      "shift": 1,
+      "switch_after": 42
+    },
+    "move_45": {
+      "shift": 1,
+      "switch_after": 45
+    },
+    "move_48": {
+      "shift": 1,
+      "switch_after": 48
+    },
+    "move_54": {}
+  }
+}

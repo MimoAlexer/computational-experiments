@@ -1,0 +1,11 @@
+[package]
+name = "weak-tone"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+description = "A controlled, paired two-tone detection experiment"
+
+[workspace]
+
+[dependencies]

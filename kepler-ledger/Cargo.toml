@@ -1,0 +1,11 @@
+[package]
+name = "kepler-ledger"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Fixed-step and fixed-force comparisons for synthetic Kepler ellipses"
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1

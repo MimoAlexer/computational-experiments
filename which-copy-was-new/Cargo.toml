@@ -1,0 +1,12 @@
+[package]
+name = "same-line"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "A deterministic line-diff experiment with planted history and shortest-path oracles"
+
+[profile.release]
+overflow-checks = true
+
+[dependencies]

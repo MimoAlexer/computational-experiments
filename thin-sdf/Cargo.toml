@@ -1,0 +1,11 @@
+[package]
+name = "thin-sdf"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85.1"
+publish = false
+description = "Separate lost samples from missed intersections in CPU sphere tracing"
+
+[profile.release]
+codegen-units = 1
+overflow-checks = true

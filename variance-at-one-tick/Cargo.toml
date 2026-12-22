@@ -1,0 +1,13 @@
+[package]
+name = "variance-at-one-tick"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+description = "Binary64 variance, input quantization, and the geometry of merge trees"
+default-run = "variance-at-one-tick"
+
+[profile.release]
+overflow-checks = true
+
+[workspace]
